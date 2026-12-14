@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper. Its full reference will be added here on publication."
+title: "EQM: firmware framework and server for a low-cost environmental quality monitor"
+type: software
+license: MIT
+authors:
+  - family-names: Vats
+    given-names: Prince
+  - family-names: Patel
+    given-names: Sameer

@@ -1,0 +1,9 @@
+# your own settings: never commit them
+firmware/EQM_firmware/config.h
+server/.env
+
+# build and Python leftovers
+__pycache__/
+*.pyc
+build/
+desktop.ini
