@@ -21,7 +21,7 @@ The firmware runs two FreeRTOS tasks on the two cores of the ESP32:
 2. **Retransmission task (core 0).** Whenever the network is available, it sends the queued records one by
    one (`POST /sync`), without interrupting measurements. Its progress is stored as a byte-offset pointer on
    the SD card, so records already sent are not sent again after a restart. The queue is compacted once
-   1 MB of it has been resent, and it is cleared if more than 100 MB is waiting (about 17 days of complete
+   1 MB of it has been resent, and it is cleared if more than 100 MB is waiting (about a month of complete
    outage at a 3 s interval); those records then remain only in the daily files.
 
 Access to the SD card is shared between the two tasks with a mutex. A 120 s watchdog restarts the device if
